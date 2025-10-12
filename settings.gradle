@@ -1,0 +1,6 @@
+rootProject.name = 'ms-smart-rma'
+
+include("order-service")
+include("management-service")
+include("notification-service")
+include("discovery-server")
